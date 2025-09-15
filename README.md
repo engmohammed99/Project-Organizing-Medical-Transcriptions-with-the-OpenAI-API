@@ -1,3 +1,4 @@
+![electronic_medical_records](electronic_medical_records.png)
 # Organizing Medical Transcriptions with the OpenAI API
 
 Medical professionals often summarize patient encounters in transcripts written in natural language, which include details about symptoms, diagnoses, and treatments.  
