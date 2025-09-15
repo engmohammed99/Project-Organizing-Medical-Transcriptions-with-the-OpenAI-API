@@ -42,5 +42,4 @@ The dataset contains **anonymized medical transcriptions** categorized by specia
 
 ---
 
-## 📂 Project Structure
 
